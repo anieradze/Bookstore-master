@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShop - Your Favorite Bookstore</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <button class="menu-btn" aria-label="Open Menu">☰</button>
+
+    <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="What are you looking for?" aria-label="Search Books">
+    </div>
+
+    <div class="header-right">
+        <button class="icon-btn" aria-label="User Account">👤</button>
+        <button class="icon-btn" aria-label="Favorites">♡</button>
+        <button class="basket-btn">🛒 Basket</button>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>New Releases This Week</h1>
+            <p>It's time to update your reading list with some of the latest and greatest releases in the literary world. From heart-pumping thrillers to captivating memoirs, this week's new releases offer something for everyone.</p>
+            <button class="btn subscribe-btn">Subscribe</button>
+        </div>
+        <div class="hero-image">
+            <img src="images/hero-books.png" alt="Featured Books">
+        </div>
+    </section>
+
+    <section class="books-section">
+        <h2>Top Sellers</h2>
+        <div class="genre-select">
+            <select>
+                <option>Choose a genre</option>
+                <option>Fiction</option>
+                <option>Non-Fiction</option>
+                <option>Mystery</option>
+            </select>
+        </div>
+        <div class="books-grid">
+            <article class="book-card">
+                <img src="images/time-has-come.png" alt="The Time Has Come">
+                <div class="book-info">
+                    <h3>The Time Has Come</h3>
+                    <p>Lindbergh's Pharmacy is an Athens, Georgia, institution...</p>
+                    <div class="price">
+                        <span class="current">$27.89</span>
+                        <span class="original">$30.99</span>
+                    </div>
+                    <button class="btn add-btn">🛒 Add to basket</button>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <img src="images/catastrophe.png" alt="I Want A Better Catastrophe">
+                <div class="book-info">
+                    <h3>I Want A Better Catastrophe...</h3>
+                    <p>With global warming projected to rocket past the...</p>
+                    <div class="price">
+                        <span class="current">$26.99</span>
+                        <span class="original">$29.99</span>
+                    </div>
+                    <button class="btn add-btn">🛒 Add to basket</button>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <img src="images/government.png" alt="My Government Means To Kill Me">
+                <div class="book-info">
+                    <h3>My Government Means To Kill Me</h3>
+                    <p>A powerful debut novel about activism and identity...</p>
+                    <div class="price">
+                        <span class="current">$24.99</span>
+                        <span class="original">$28.99</span>
+                    </div>
+                    <button class="btn add-btn">🛒 Add to basket</button>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <img src="images/time-has-come.png" alt="The Time Has Come">
+                <div class="book-info">
+                    <h3>The Time Has Come</h3>
+                    <p>Lindbergh's Pharmacy is an Athens, Georgia, institution...</p>
+                    <div class="price">
+                        <span class="current">$27.89</span>
+                        <span class="original">$30.99</span>
+                    </div>
+                    <button class="btn add-btn">🛒 Add to basket</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="books-section">
+        <h2>Recommended for you</h2>
+        <div class="books-grid">
+            <article class="book-card">
+                <img src="images/catastrophe.png" alt="Pride and Protest">
+                <div class="book-info">
+                    <h3>Pride and Protest</h3>
+                    <p>A woman goes head-to-head with the CEO of...</p>
+                    <div class="price">
+                        <span class="current">$15.50</span>
+                        <span class="original">$18.50</span>
+                    </div>
+                    <button class="btn add-btn">🛒 Add to basket</button>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <img src="images/government.png" alt="Forget a Mentor">
+                <div class="book-info">
+                    <h3>Forget a Mentor, Find...</h3>
+                    <p>In this powerful yet practical book, economist and...</p>
+                    <div class="price">
+                        <span class="current">$29.99</span>
+                        <span class="original">$32.99</span>
+                    </div>
+                    <button class="btn add-btn">🛒 Add to basket</button>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <img src="images/time-has-come.png" alt="The Midnight Library">
+                <div class="book-info">
+                    <h3>The Midnight Library</h3>
+                    <p>Between life and death there is a library...</p>
+                    <div class="price">
+                        <span class="current">$19.99</span>
+                        <span class="original">$24.99</span>
+                    </div>
+                    <button class="btn add-btn">🛒 Add to basket</button>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <img src="images/Product%20photo.png" alt="Climate Fiction">
+                <div class="book-info">
+                    <h3>Climate Fiction</h3>
+                    <p>Stories about our changing world and future...</p>
+                    <div class="price">
+                        <span class="current">$22.99</span>
+                        <span class="original">$26.99</span>
+                    </div>
+                    <button class="btn add-btn">🛒 Add to basket</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <h2>News</h2>
+        <div class="news-grid">
+            <article class="news-card">
+                <div class="news-content">
+                    <h3>The Books You Need to Read in 2023</h3>
+                    <p>This is the blog we know you've all been waiting for. We present the top 10 titles for 2023 in fiction, non-fiction and children's books; a glorious mix of masterful storytelling, compelling subject matter and page-turning thrills...</p>
+                </div>
+                <img src="images/time-has-come.png" alt="News Image">
+            </article>
+
+            <article class="news-card">
+                <div class="news-content">
+                    <h3>February's Best Children's Books</h3>
+                    <p>Some of the finest children's authors currently writing have books publishing this month, from Natasha Farrant to Elie McNicoll and from Tamsyn Murray to Harriet Muncaster. Across all areas and age ranges there are plenty of fantastic titles...</p>
+                </div>
+                <img src="images/catastrophe.png" alt="News Image">
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-top">
+        <div class="footer-brand">
+            <div class="logo">BookShop</div>
+            <nav class="footer-nav">
+                <a href="#">About</a>
+                <a href="#">Features</a>
+                <a href="#">Pricing</a>
+                <a href="#">Gallery</a>
+                <a href="#">Team</a>
+            </nav>
+        </div>
+        <div class="newsletter">
+            <p>Subscribe to stay tuned for new product and latest updates. Let's do it!</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button class="btn">Subscribe</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <nav class="legal-nav">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Sales and Refunds</a>
+            <a href="#">Legal</a>
+        </nav>
+        <div class="social-links">
+            <a href="#">G</a>
+            <a href="#">f</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
